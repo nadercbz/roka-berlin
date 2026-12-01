@@ -1,0 +1,29 @@
+{
+ "haus": true,
+ "hausHoch": true,
+ "hausRohre": true,
+ "hausRohreHoch": true,
+ "fahrten": {
+  "quer": [
+   "fallrohr",
+   "kuechenleitung",
+   "grundleitung",
+   "revisionsschacht",
+   "hebeanlage",
+   "fettabscheider",
+   "hausanschluss"
+  ],
+  "hoch": [
+   "fallrohr",
+   "kuechenleitung",
+   "grundleitung",
+   "revisionsschacht",
+   "hebeanlage",
+   "fettabscheider",
+   "hausanschluss"
+  ]
+ },
+ "film": true,
+ "filmPoster": true,
+ "filmUntertitel": true
+}

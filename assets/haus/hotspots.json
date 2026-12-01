@@ -1,0 +1,227 @@
+{
+ "beschreibung": "Pixelanteile 0..1, Ursprung oben links. sichtbar = freie Sichtlinie von der Kamera.",
+ "formate": {
+  "quer": {
+   "breite": 2560,
+   "hoehe": 1600,
+   "punkte": {
+    "fallrohr": {
+     "x": 0.7565,
+     "y": 0.442,
+     "px": [
+      1937,
+      707
+     ],
+     "welt_m": [
+      0.288,
+      -3.968,
+      10.05
+     ],
+     "sichtbar": true,
+     "verdeckt_durch": null
+    },
+    "kuechenleitung": {
+     "x": 0.7355,
+     "y": 0.7188,
+     "px": [
+      1883,
+      1150
+     ],
+     "welt_m": [
+      0.62,
+      -2.95,
+      1.35
+     ],
+     "sichtbar": true,
+     "verdeckt_durch": null
+    },
+    "grundleitung": {
+     "x": 0.6335,
+     "y": 0.8763,
+     "px": [
+      1622,
+      1402
+     ],
+     "welt_m": [
+      0.21,
+      2.8,
+      -2.95
+     ],
+     "sichtbar": true,
+     "verdeckt_durch": null
+    },
+    "revisionsschacht": {
+     "x": 0.8544,
+     "y": 0.7897,
+     "px": [
+      2187,
+      1264
+     ],
+     "welt_m": [
+      0.0,
+      -9.6,
+      -1.3
+     ],
+     "sichtbar": true,
+     "verdeckt_durch": null
+    },
+    "hebeanlage": {
+     "x": 0.6962,
+     "y": 0.8312,
+     "px": [
+      1782,
+      1330
+     ],
+     "welt_m": [
+      0.25,
+      -0.575,
+      -1.9
+     ],
+     "sichtbar": true,
+     "verdeckt_durch": null
+    },
+    "fettabscheider": {
+     "x": 0.7209,
+     "y": 0.8179,
+     "px": [
+      1846,
+      1309
+     ],
+     "welt_m": [
+      0.22,
+      -1.925,
+      -1.6
+     ],
+     "sichtbar": true,
+     "verdeckt_durch": null
+    },
+    "hausanschluss": {
+     "x": 0.4847,
+     "y": 0.9087,
+     "px": [
+      1241,
+      1454
+     ],
+     "welt_m": [
+      0.21,
+      10.2,
+      -3.154
+     ],
+     "sichtbar": true,
+     "verdeckt_durch": null
+    }
+   }
+  },
+  "hoch": {
+   "breite": 1200,
+   "hoehe": 1800,
+   "punkte": {
+    "fallrohr": {
+     "x": 0.7299,
+     "y": 0.5641,
+     "px": [
+      876,
+      1015
+     ],
+     "welt_m": [
+      0.288,
+      -3.968,
+      10.05
+     ],
+     "sichtbar": true,
+     "verdeckt_durch": null
+    },
+    "kuechenleitung": {
+     "x": 0.6926,
+     "y": 0.7691,
+     "px": [
+      831,
+      1384
+     ],
+     "welt_m": [
+      0.62,
+      -2.95,
+      1.35
+     ],
+     "sichtbar": true,
+     "verdeckt_durch": null
+    },
+    "grundleitung": {
+     "x": 0.5114,
+     "y": 0.8858,
+     "px": [
+      614,
+      1594
+     ],
+     "welt_m": [
+      0.21,
+      2.8,
+      -2.95
+     ],
+     "sichtbar": true,
+     "verdeckt_durch": null
+    },
+    "revisionsschacht": {
+     "x": 0.904,
+     "y": 0.8216,
+     "px": [
+      1085,
+      1479
+     ],
+     "welt_m": [
+      0.0,
+      -9.6,
+      -1.3
+     ],
+     "sichtbar": true,
+     "verdeckt_durch": null
+    },
+    "hebeanlage": {
+     "x": 0.6229,
+     "y": 0.8524,
+     "px": [
+      747,
+      1534
+     ],
+     "welt_m": [
+      0.25,
+      -0.575,
+      -1.9
+     ],
+     "sichtbar": true,
+     "verdeckt_durch": null
+    },
+    "fettabscheider": {
+     "x": 0.6668,
+     "y": 0.8425,
+     "px": [
+      800,
+      1517
+     ],
+     "welt_m": [
+      0.22,
+      -1.925,
+      -1.6
+     ],
+     "sichtbar": true,
+     "verdeckt_durch": null
+    },
+    "hausanschluss": {
+     "x": 0.2468,
+     "y": 0.9098,
+     "px": [
+      296,
+      1638
+     ],
+     "welt_m": [
+      0.21,
+      10.2,
+      -3.154
+     ],
+     "sichtbar": true,
+     "verdeckt_durch": null
+    }
+   }
+  }
+ }
+}
